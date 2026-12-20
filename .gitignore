@@ -1,0 +1,4 @@
+# Fichiers sources lourds non nécessaires au déploiement web
+RORI PDF.pdf
+.DS_Store
+Thumbs.db
